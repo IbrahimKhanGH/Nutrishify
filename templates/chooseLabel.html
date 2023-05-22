@@ -11,8 +11,13 @@
       rel="stylesheet"
       href="{{ url_for('static', filename='style.css') }}"
     />
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='navbar.css') }}"
+    />
   </head>
   <body>
+    {% include 'navbar.html' %}
     <div class="container">
       <h1 class="logo">Choose Your Spotify Nutrition Label</h1>
       <button class="spotify-button" onclick="window.location.href='/wordLabel'">
