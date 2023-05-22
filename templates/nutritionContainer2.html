@@ -1,8 +1,8 @@
 {% macro nutritionContainer2(display_name, songs, id, duration) -%}
-    <div class="nutritionContainer" id="{{ id }}">
+    <div class="nutritionContainer2" id="{{ id }}">
       {% if songs %}
       <div class="topWords">
-        <section class="performance-facts">
+        <section class="performance-facts2">
           <header class="performance-facts__header">
             <h1 class="performance-facts__title">Spotify Nutrition</h1>
             <hr class="title-line" />
@@ -29,30 +29,30 @@
     
               <tr class="Total-Word-Count">
                 <th colspan="2">
-                  <b>Words</b>
+                  <b>Songs</b>
                 </th>
     
-                <td><b></b></td>
+                <td><b>453</b></td>
               </tr>
               <tr class="thick-row">
                 <td colspan="3" class="small-info">
-                  * relative word % 
+                  * relative song % 
                 </td>
               </tr>
               <tr>
                 <th colspan="2">
-                  <b>{{ (songs[0]['name']) }}</b>&nbsp;&nbsp;&nbsp;{{ (songs[1]['artists'][0]['name']) }}
+                  <b>{{ (songs[0]['name']) }}</b>&nbsp;&nbsp;&nbsp;{{ (songs[0]['artists'][0]['name']) }}
                 </th>
                 <td>
-                  <b></b>
+                  <b>17%</b>
                 </td>
     
               </tr>
               <tr>
                 <td class="blank-cell"></td>
-                <th>{{ (songs[1]['name']) }}&nbsp;&nbsp;&nbsp;- {{ (songs[1]['artists'][0]['name']) }}</th>
+                <th>{{ (songs[1]['name']) }}&nbsp;&nbsp;&nbsp; {{ (songs[1]['artists'][0]['name']) }}</th>
                 <td>
-                  <b></b>
+                  <b>13%</b>
                 </td>
               </tr>
               <tr>
@@ -61,7 +61,7 @@
                   <i>{{ (songs[2]['name']) }}</i>&nbsp;&nbsp;&nbsp;{{ (songs[2]['artists'][0]['name']) }}
                 </th>
                 <td>
-                  <b></b>
+                  <b>9%</b>
                 </td>
               </tr>
               <tr>
@@ -69,7 +69,7 @@
                   <b>{{ (songs[3]['name']) }}</b>&nbsp;&nbsp;&nbsp;{{ (songs[3]['artists'][0]['name']) }}
                 </th>
                 <td>
-                  <b></b>
+                  <b>4%</b>
                 </td>
               </tr>
               <tr>
@@ -77,7 +77,7 @@
                   <b>{{ (songs[4]['name']) }}</b>&nbsp;&nbsp;&nbsp;{{ (songs[4]['artists'][0]['name']) }}
                 </th>
                 <td>
-                  <b></b>
+                  <b>3%</b>
                 </td>
               </tr>
               <tr>
@@ -85,14 +85,14 @@
                   <b>{{ (songs[5]['name']) }}</b>&nbsp;&nbsp;&nbsp;{{ (songs[5]['artists'][0]['name']) }}
                 </th>
                 <td>
-                  <b></b>
+                  <b>1.2%</b>
                 </td>
               </tr>
               <tr class="thick-end">
                 <th colspan="2">
                   <b>{{ (songs[6]['name']) }}</b>&nbsp;&nbsp;&nbsp;{{ (songs[6]['artists'][0]['name']) }}
                 </th>
-                <td><b></b></td>
+                <td><b>.6%</b></td>
               </tr>
             </tbody>
           </table>
